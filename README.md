@@ -1,0 +1,1 @@
+# smart-dustbin-app-2026
