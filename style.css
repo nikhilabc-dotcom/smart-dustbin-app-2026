@@ -1,0 +1,252 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* MAIN BACKGROUND */
+body {
+    background: #080d19;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    background: #101827;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+/* SECTIONS */
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 25px;
+    color: white;
+}
+
+/* BLUETOOTH BOX */
+.bluetooth-box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+#status {
+    background: #3b1c2a;
+    color: #fb7185;
+    padding: 12px;
+    border-radius: 25px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+#connectBtn {
+    background: #2563eb;
+    width: 100%;
+}
+
+#disconnectBtn {
+    background: #475569;
+    width: 100%;
+}
+
+/* MOVEMENT CONTROL */
+.movement {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    width: 100%;
+}
+
+.movement .middle {
+    display: contents;
+}
+
+/* ALL MOVEMENT BUTTONS */
+.movement button {
+    width: 100%;
+    min-height: 105px;
+    border: none;
+    border-radius: 22px;
+    background: #2864e8;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FORWARD */
+.forward {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+/* LEFT */
+.left {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+/* STOP */
+.stop {
+    grid-column: 2;
+    grid-row: 2;
+    background: #e52323 !important;
+}
+
+/* RIGHT */
+.right {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+/* BACKWARD */
+.backward {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+/* LID CONTROL */
+.lid {
+    display: flex;
+    gap: 12px;
+}
+
+.lid button {
+    flex: 1;
+    min-height: 75px;
+    border: none;
+    border-radius: 18px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.open {
+    background: #16a34a;
+}
+
+.close {
+    background: #ea580c;
+}
+
+/* MESSAGE BOX */
+#message {
+    background: #1e293b;
+    color: #38bdf8;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* BUTTON EFFECT */
+button:active {
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 400px) {
+
+    .container {
+        padding: 15px;
+    }
+
+    .movement {
+        gap: 7px;
+    }
+
+    .movement button {
+        min-height: 85px;
+        font-size: 15px;
+        border-radius: 15px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
+
+/* BLUETOOTH CONNECTION */
+
+.bluetooth-box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+#status {
+    padding: 13px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.connected {
+    background: #14532d;
+    color: #4ade80;
+}
+
+.disconnected {
+    background: #7f1d1d;
+    color: #fca5a5;
+}
+
+#connectBtn {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    margin-bottom: 10px;
+}
+
+#disconnectBtn {
+    width: 100%;
+    background: #475569;
+    color: white;
+}

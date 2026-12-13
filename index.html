@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Dustbin Controller</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <!-- Bluetooth Connection -->
+
+        <section class="bluetooth-box">
+
+            <h2>Bluetooth Connection</h2>
+
+            <div id="status" class="disconnected">
+                ● Disconnected
+            </div>
+
+            <button id="connectBtn"
+                onclick="connectBluetooth()">
+                🔵 CONNECT ESP32
+            </button>
+
+            <button id="disconnectBtn"
+                onclick="disconnectBluetooth()">
+                DISCONNECT
+            </button>
+
+        </section>
+
+        <h1>SMART DUSTBIN</h1>
+        <p>Bluetooth Control Panel</p>
+    </header>
+
+    <!-- Movement Control -->
+
+    <section class="control-box">
+
+        <h2>Movement Control</h2>
+
+        <div class="movement">
+
+            <button class="forward"
+                onclick="sendCommand('F')">
+                ⬆ Forward
+            </button>
+
+            <div class="middle">
+
+                <button class="left"
+                    onclick="sendCommand('L')">
+                    ⬅ Left
+                </button>
+
+                <button class="stop"
+                    onclick="sendCommand('S')">
+                    STOP
+                </button>
+
+                <button class="right"
+                    onclick="sendCommand('R')">
+                    Right ➡
+                </button>
+
+            </div>
+
+            <button class="backward"
+                onclick="sendCommand('B')">
+                ⬇ Backward
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Lid Control -->
+
+    <section class="control-box">
+
+        <h2>Lid Control</h2>
+
+        <div class="lid">
+
+            <button class="open"
+                onclick="sendCommand('O')">
+                OPEN LID
+            </button>
+
+            <button class="close"
+                onclick="sendCommand('C')">
+                CLOSE LID
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ESP32 Messages -->
+
+    <section class="control-box">
+
+        <h2>ESP32 Messages</h2>
+
+        <div id="message">
+            Waiting for messages...
+        </div>
+
+    </section>
+
+
+    <footer>
+        Smart Dustbin Project
+        <br>
+        Powered by ESP32
+    </footer>
+
+</div>
+
+<!-- JavaScript Connection -->
+<script src="script.js"></script>
+
+</body>
+</html>
